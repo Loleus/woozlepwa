@@ -1,0 +1,10 @@
+{
+  "liveServer.settings.https": {
+    "enable": true,
+    "key": "E:\\dist-pwa_woozle\\.ssl\\key.pem",
+    "cert": "E:\\dist-pwa_woozle\\.ssl\\cert.pem",
+    "passphrase": ""
+  },
+  "liveServer.settings.port": 5500
+}
+  
